@@ -14,6 +14,7 @@ Plain HTML and CSS, hosted on GitHub Pages. There is no build step or JavaScript
 |---|---|
 | `index.html` | The whole site |
 | `styles.css` | Styles and responsive layout |
+| `Mario-Lucido-Resume.pdf` | Current resume |
 | `assets/images/` | Project screenshots |
 | `projects.html`, `resume.html`, `contact.html` | Redirects that keep old links working |
 

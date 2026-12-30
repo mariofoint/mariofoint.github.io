@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mario Lucido - Software Developer</title>
-  <meta name="description" content="Portfolio of Mario Lucido: GPU computing, machine learning inference, systems programming and 3D graphics projects.">
+  <meta name="description" content="Portfolio of Mario Lucido, software developer: full-stack web apps, machine learning, GPU computing and 3D graphics projects.">
   <meta property="og:title" content="Mario Lucido - Software Developer">
-  <meta property="og:description" content="GPU computing, machine learning inference, systems programming and 3D graphics projects.">
+  <meta property="og:description" content="Full-stack web apps, machine learning, GPU computing and 3D graphics projects.">
   <meta property="og:image" content="https://mariofoint.github.io/assets/images/frogger_3d.jpg">
   <meta property="og:url" content="https://mariofoint.github.io/">
   <link rel="stylesheet" href="styles.css">
@@ -28,18 +28,42 @@
     <section id="intro" class="intro">
       <h1>Hello! I'm Mario Lucido</h1>
       <p>
-        I'm a Computer Science student at Sonoma State University (B.S. in CS, minor in Philosophy), passionate about GPU acceleration, robotics, and real-world AI deployment. I'm currently a Technology Intern at OurCo, where I focus on QA, CI/CD improvements, and cross-platform reliability.
+        I'm an Implementation Consultant at FAST Enterprises in Olympia, WA, where I turn the needs of state government teams into working software. I hold a B.S. in Computer Science with a minor in Philosophy from Sonoma State University (May 2026). I build full-stack apps in React, TypeScript and Python, and I care about making AI useful and responsible.
       </p>
       <p class="links">
         <a class="button" href="https://github.com/mariofoint">GitHub</a>
         <a class="button" href="https://www.linkedin.com/in/mario-lucido-b556a628a">LinkedIn</a>
-        <a class="button secondary" href="Mario%20Lucido%20Resume-Spring%202025.pdf">Resume (PDF)</a>
+        <a class="button secondary" href="Mario-Lucido-Resume.pdf">Resume (PDF)</a>
       </p>
     </section>
 
     <section id="projects">
       <h2>Projects</h2>
       <div class="grid">
+        <article class="card">
+          <h3>SpeakEasy: Vocal Analysis</h3>
+          <p>Co-developed a deployed vocal analysis app. I built interactive charts of pitch and formant frequencies, and connected the React frontend to the Flask analysis endpoints.</p>
+          <p class="tags">React · TypeScript · Chart.js · Flask · Team project</p>
+          <div class="actions">
+            <a href="https://speak-easy-pied.vercel.app/" class="button">Open app</a>
+            <a href="https://github.com/EnzoLucido/speak-easy" class="button secondary">View code</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Bathroom Buddy: Restroom Finder</h3>
+          <p>Built the map and search experience for a deployed restroom-finder app backed by a relational database, and contributed unit and end-to-end tests with Vitest and Playwright.</p>
+          <p class="tags">Next.js · React · TypeScript · TiDB · Firebase · Team project</p>
+          <a href="https://bathroom-buddy-map.vercel.app/" class="button">Open app</a>
+        </article>
+
+        <article class="card">
+          <h3>Gaia: Biodiversity Prediction</h3>
+          <p>Wrote data preparation and cleaning scripts, and ran model fine-tuning and training experiments for a collaborative machine learning research project.</p>
+          <p class="tags">Python · PyTorch · Team project</p>
+          <a href="https://github.com/DoctorLaplace/Gaia" class="button">View code</a>
+        </article>
+
         <article class="card">
           <img src="assets/images/batch_scaling_plot.png" alt="Chart of latency per sample against batch size for CPU, CUDA and TensorRT" loading="lazy">
           <h3>GPU Inference Benchmarking: Loan Risk Predictor</h3>
@@ -93,24 +117,23 @@
         <div class="card">
           <h3>Languages</h3>
           <ul>
-            <li>C++, Python, SQL</li>
-            <li>Java, JavaScript, HTML/CSS</li>
+            <li>JavaScript, TypeScript, Python, SQL</li>
+            <li>C#, C++, Java</li>
           </ul>
         </div>
         <div class="card">
           <h3>Tools and Frameworks</h3>
           <ul>
-            <li>CUDA, TensorRT, ONNX Runtime</li>
-            <li>PyTorch, Jupyter, Three.js</li>
-            <li>Git, GitHub, VS Code</li>
+            <li>React, Next.js, Flask, Chart.js</li>
+            <li>PyTorch, ONNX Runtime, CUDA, TensorRT</li>
+            <li>TiDB, Firebase, Three.js</li>
           </ul>
         </div>
         <div class="card">
-          <h3>Specialized Topics</h3>
+          <h3>Testing and Tools</h3>
           <ul>
-            <li>GPU inference benchmarking</li>
-            <li>Systems programming</li>
-            <li>Embedded robotics</li>
+            <li>Playwright, Selenium, Vitest</li>
+            <li>Git</li>
           </ul>
         </div>
       </div>
@@ -119,20 +142,28 @@
     <section id="experience">
       <h2>Experience</h2>
       <div class="card">
-        <h3>Technology Intern, OurCo</h3>
-        <p><em>March 2025 – Present</em></p>
+        <h3>Implementation Consultant, FAST Enterprises</h3>
+        <p><em>Olympia, WA · July 2026 – Present</em></p>
         <ul>
-          <li>Led QA testing and triaged cross-platform bugs for Web, iOS, and Android</li>
-          <li>Collaborated with engineers to improve CI/CD pipelines and bug reporting flows</li>
-          <li>Created onboarding guides for new interns and improved regression documentation</li>
+          <li>Work directly with state government stakeholders to gather requirements and turn them into working software configurations for business licensing</li>
+          <li>Debug processing issues using SQL and database analysis, and support testing and production releases</li>
+          <li>Present software demonstrations and refine functionality based on user feedback</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Technology Intern, OurCo</h3>
+        <p><em>Remote · March 2025 – July 2026</em></p>
+        <ul>
+          <li>Tested web, iOS, and Android applications, and coordinated bug triage and regression testing with engineers</li>
+          <li>Built Selenium automation to replace repetitive manual testing</li>
         </ul>
       </div>
     </section>
 
     <section id="resume">
       <h2>Resume</h2>
-      <p class="center"><a class="button" href="Mario%20Lucido%20Resume-Spring%202025.pdf">Open resume (PDF)</a></p>
-      <iframe src="Mario%20Lucido%20Resume-Spring%202025.pdf" title="Mario Lucido's resume" loading="lazy"></iframe>
+      <p class="center"><a class="button" href="Mario-Lucido-Resume.pdf">Open resume (PDF)</a></p>
+      <iframe src="Mario-Lucido-Resume.pdf" title="Mario Lucido's resume" loading="lazy"></iframe>
     </section>
 
     <section id="contact" class="center">
