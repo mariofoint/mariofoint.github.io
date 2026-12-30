@@ -1,65 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mario Lucido - Software Developer</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Portfolio of Mario Lucido: GPU computing, machine learning inference, systems programming and 3D graphics projects.">
+  <meta property="og:title" content="Mario Lucido - Software Developer">
+  <meta property="og:description" content="GPU computing, machine learning inference, systems programming and 3D graphics projects.">
+  <meta property="og:image" content="https://mariofoint.github.io/assets/images/frogger_3d.jpg">
+  <meta property="og:url" content="https://mariofoint.github.io/">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  <!-- Navigation (optional if you want to keep it simple) -->
   <header>
-    <nav>
+    <nav aria-label="Main">
+      <a class="brand" href="#intro">Mario Lucido</a>
       <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <!-- Intro -->
     <section id="intro" class="intro">
       <h1>Hello! I'm Mario Lucido</h1>
       <p>
         I'm a Computer Science student at Sonoma State University (B.S. in CS, minor in Philosophy), passionate about GPU acceleration, robotics, and real-world AI deployment. I'm currently a Technology Intern at OurCo, where I focus on QA, CI/CD improvements, and cross-platform reliability.
       </p>
+      <p class="links">
+        <a class="button" href="https://github.com/mariofoint">GitHub</a>
+        <a class="button" href="https://www.linkedin.com/in/mario-lucido-b556a628a">LinkedIn</a>
+        <a class="button secondary" href="Mario%20Lucido%20Resume-Spring%202025.pdf">Resume (PDF)</a>
+      </p>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="skills">
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assets/images/batch_scaling_plot.png" alt="Chart of latency per sample against batch size for CPU, CUDA and TensorRT" loading="lazy">
+          <h3>GPU Inference Benchmarking: Loan Risk Predictor</h3>
+          <p>Trained a PyTorch classifier on LendingClub loan data, exported it to ONNX, and measured latency on CPU, CUDA and TensorRT. For a model this small, the CPU was fastest at every batch size from 1 to 10,000.</p>
+          <p class="tags">PyTorch · ONNX Runtime · CUDA · TensorRT</p>
+          <a href="https://github.com/mariofoint/loan-risk-GPU-vs-CPU" class="button">View code</a>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/julia.png" alt="Mandelbrot set in blue and gold, rendered on the GPU" loading="lazy">
+          <h3>CUDA Fractal Renderer</h3>
+          <p>Wrote a CUDA kernel that computes every pixel of a 1024 x 1024 fractal in parallel, plus a GPU and CPU comparison that shows when transfer and launch costs outweigh the speedup.</p>
+          <p class="tags">CUDA · C++</p>
+          <a href="https://github.com/mariofoint/CS-351-computer-architecture/tree/main/Project-4" class="button">View code</a>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/frogger_3d.jpg" alt="Frog crossing lanes of snowmen toward a campfire" loading="lazy">
+          <h3>Frogger 3D</h3>
+          <p>A Frogger-inspired 3D browser game with grid-based movement, bounding-box collisions, a follow camera, and difficulty that rises with every crossing.</p>
+          <p class="tags">Three.js · JavaScript · Vite</p>
+          <a href="https://github.com/mariofoint/CS-375-Graphics/tree/main/Final-Project" class="button">View code</a>
+        </article>
+
+        <article class="card">
+          <h3>Autonomous Robot Dog and Ethics Whitepaper</h3>
+          <p>Developed a Raspberry Pi-powered robot dog using ultrasonic and camera sensors for real-time navigation. Co-authored a whitepaper analyzing military use of robotic dogs and proposing UN-aligned regulation (IEEE, DoD).</p>
+          <p class="tags">Raspberry Pi · Robotics · Ethics</p>
+          <a href="https://docs.google.com/document/d/1ErisRR1K_JDZqaAvp737mAh5hfblJHbef4C3HyWLXQU/edit?usp=sharing" class="button">Read the paper</a>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/breakout.png" alt="Breakout game screenshot" loading="lazy">
+          <h3>Breakout</h3>
+          <p>A Java version of the arcade classic with added upgrades and paddle and ball collision mechanics, built around object interaction and inheritance.</p>
+          <p class="tags">Java</p>
+        </article>
+
+        <article class="card">
+          <img src="assets/images/plants-vs-zombies.png" alt="Tower defense game screenshot" loading="lazy">
+          <h3>Plants vs. Zombies Clone</h3>
+          <p>A tower defense game in Java that uses inheritance and polymorphism, and taught me a lot about debugging a larger project.</p>
+          <p class="tags">Java</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
       <h2>Technical Skills</h2>
-      <div class="skills-container">
-        <div class="skill-column">
+      <div class="grid three">
+        <div class="card">
           <h3>Languages</h3>
           <ul>
-            <li>C++</li>
-            <li>Python</li>
-            <li>SQL</li>
+            <li>C++, Python, SQL</li>
+            <li>Java, JavaScript, HTML/CSS</li>
           </ul>
         </div>
-        <div class="skill-column">
-          <h3>Tools & Frameworks</h3>
+        <div class="card">
+          <h3>Tools and Frameworks</h3>
           <ul>
-            <li>Git, GitHub, VS Code</li>
             <li>CUDA, TensorRT, ONNX Runtime</li>
-            <li>PyTorch, Jupyter</li>
+            <li>PyTorch, Jupyter, Three.js</li>
+            <li>Git, GitHub, VS Code</li>
           </ul>
         </div>
-        <div class="skill-column">
+        <div class="card">
           <h3>Specialized Topics</h3>
           <ul>
-            <li>GPU Inference Optimization</li>
-            <li>Embedded Robotics</li>
-            <li>Real-time ML Benchmarking</li>
+            <li>GPU inference benchmarking</li>
+            <li>Systems programming</li>
+            <li>Embedded robotics</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="experience" class="experience">
+    <section id="experience">
       <h2>Experience</h2>
-      <div class="experience-item">
-        <h3>Technology Intern – OurCo</h3>
+      <div class="card">
+        <h3>Technology Intern, OurCo</h3>
         <p><em>March 2025 – Present</em></p>
         <ul>
           <li>Led QA testing and triaged cross-platform bugs for Web, iOS, and Android</li>
@@ -68,73 +128,18 @@
         </ul>
       </div>
     </section>
-    <!-- Projects -->
-    <section id="projects" class="projects">
-      <h2>Highlighted Projects</h2>
-      <div class="project">
-        <h3>GPU Inference Benchmarking – Loan Risk Predictor</h3>
-        <p>Trained a PyTorch classifier on 2M records, exported to ONNX, and benchmarked inference latency across CPU, CUDA, and TensorRT for real-time use cases.</p>
-        <img src="assets/images/batch_scaling_plot.png" alt="Graph showing the data of the benchmarking" style="width: 700px; height: auto;" class="project-image" />
-        
-        <div class="project-link">
-          <a href="https://github.com/mariofoint/loan-risk-gpu-vs-cpu" class="button">View Project</a>
-        </div>
-      </div>
-      <div class="project">
-        <h3>CUDA Julia Set Renderer</h3>
-        <p>Implemented a GPU-accelerated Julia Set fractal renderer using CUDA. Profiled kernel launches, memory transfers, and vector scaling behavior.</p>
-        <img src="assets/images/julia.png" alt="julia image" class="project-image" />
-        <div class="project-link">
-          <a href="https://github.com/mariofoint/CS-351-computer-architecture/tree/main/Project-4" class="button">View Project</a>
-        </div>
-      </div>
-      <div class="project">
-        <h3>Autonomous Robot Dog + Ethics Whitepaper</h3>
-        <p>Developed a Raspberry Pi-powered robot dog using ultrasonic and camera sensors for real-time navigation. Co-authored a whitepaper analyzing military use of robotic dogs and proposing UN-aligned regulation (IEEE, DoD).</p>
-        <a href="https://docs.google.com/document/d/1ErisRR1K_JDZqaAvp737mAh5hfblJHbef4C3HyWLXQU/edit?usp=sharing" class="button">View Project</a>
-      </div>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <p class="center"><a class="button" href="Mario%20Lucido%20Resume-Spring%202025.pdf">Open resume (PDF)</a></p>
+      <iframe src="Mario%20Lucido%20Resume-Spring%202025.pdf" title="Mario Lucido's resume" loading="lazy"></iframe>
     </section>
 
-    <section class="projects">
-      <h2>More Projects</h2>
-      <article class="project">
-        <h3>Frogger 3D</h3>
-        <p>Developed a Frogger-inspired 3D game using Three.js and JavaScript. Implemented grid-based movement, increasing difficulty, and collision detection using bounding boxes.</p>
-        <img src="assets/images/frogger_3d.png" alt="Frogger 3D Game Screenshot" class="project-image" />
-        <div class="project-link">
-        <a href="https://github.com/mariofoint/CS-375-Graphics/tree/main/Final-Project" target="_blank" class="button">View Project</a>
-        </div>
-      </article>
-      <article class="project">
-        <h3>Breakout Game</h3>
-        <p>This Java project showcases my understanding of object interaction and inheritance. I enhanced the classic arcade game Breakout by adding upgrades and implementing the paddle-ball collision mechanics.</p>
-        <img src="assets/images/breakout.png" alt="Breakout Game Screenshot" class="project-image" />
-      </article>
-      <article class="project">
-        <h3>Plants vs Zombies Clone</h3>
-        <p>A tower defense game developed as a clone of Plants vs Zombies, demonstrating my skills in inheritance, polymorphism, and debugging large projects. It was a significant learning experience in handling complex game mechanics and graphics.</p>
-        <img src="assets/images/plants-vs-zombies.png" alt="Plants vs Zombies Clone" class="project-image" />
-      </article>
-    </section>
-
-    <!-- Resume -->
-    <section id="resume" class="resume">
-      <h1>Resume</h1>
-      <iframe src="/Mario Lucido Resume-Spring 2025.pdf" width="100%" height="600px"></iframe>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="contact">
-      <h1>Contact</h1>
-      <p>Email: MarioLucido94@gmail.com</p>
-      <p>Phone: 707-301-0025</p>
+    <section id="contact" class="center">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:MarioLucido94@gmail.com">MarioLucido94@gmail.com</a></p>
+      <p>Phone: <a href="tel:+17073010025">707-301-0025</a></p>
     </section>
   </main>
-
-  <style>
-    footer {
-      display: none !important;
-    }
-  </style>
 </body>
 </html>
